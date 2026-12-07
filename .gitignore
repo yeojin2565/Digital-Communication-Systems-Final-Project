@@ -1,0 +1,26 @@
+# Experiment results
+/results/
+/check_node_execution_time.png
+
+# Personal image
+/my_photo.jpg
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+.env
+
+# IDE settings
+.vscode/
+.idea/
+
+# OS-generated files
+.DS_Store
+Thumbs.db
